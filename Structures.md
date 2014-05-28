@@ -2,6 +2,7 @@
 **Action**
 * Activation
 * Inhibition
+* Binding (neutral) - to have additional user-defined rules for this type
 
 **Nature**
 * Physical (PPI)
