@@ -1,6 +1,7 @@
 Summarize meetings, key questions and developments here (most recent up top):
 
 **June 3, 2014:**
+
 Panel vs menu/dialogs?  Depends on number of widgets.  Scrolling panel?
 Batch run a list of networks that point to separate config files?
 
