@@ -1,1 +1,14 @@
-Summarize meetings, key questions and developments here.
+Summarize meetings, key questions and developments here (most recent up top):
+
+June 3, 2014:
+Panel vs menu/dialogs?  Depends on number of widgets.  Scrolling panel?
+Batch run a list of networks that point to separate config files?
+
+Two questions for Alex and Scooter:
+1) What are best methods to output results to a log file. See specific question on wiki.
+2) Is there a better way to pass JGraphT levels back to cityscape after sorting? 
+
+For meeting of A, S, M, and G:
+Methods for users to define and apply edge rules.  Interactive.  File type to save network settings for general use or modification in a spreadsheet.  
+Consider mapping edgeType–>rule and edgesOfNetwork–>edgeTypes
+Methods for users to predict the gene expression of a node in a network useful to major users?
