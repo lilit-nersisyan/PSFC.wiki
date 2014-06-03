@@ -12,5 +12,5 @@ Megan
     - [x] Two basic science
     Resolution: Posted Uri Alon review "Network motifs: theory and experimental approaches" on Resources page on June 2, 2014
 
-- [ ] for an empty checkbox
-- [x] for a checked checkbox
+_- [ ] for an empty checkbox_
+_- [x] for a checked checkbox_
