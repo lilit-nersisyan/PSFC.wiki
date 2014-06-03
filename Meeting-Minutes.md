@@ -12,6 +12,6 @@ Two questions for Alex and Scooter:
 2) Is there a better way to pass JGraphT levels back to cityscape after sorting?  (See wiki)
 
 For meeting of A, S, M, and G:
-Methods for users to define and apply edge rules.  Interactive.  File type to save network settings for general use or modification in a spreadsheet.  
+Methods for users to define and apply edge rules.  Interactive vs offline editing in a spreadsheet or other software.  File type to save network settings for general use or modification in a spreadsheet.  
 Consider mapping edgeType–>rule and edgesOfNetwork–>edgeTypes
 Methods for users to predict the gene expression of a node in a network useful to major users?
