@@ -1,7 +1,7 @@
-- [x] Network motif paper revision, test case construction (Due 10 June)
-- [x] Specification of GUI panel functional items (Due 10 June)
-- [x] Code revision, clean-up (Due June 6)
-- [x] Attribute mapping in Cytoscape (Due June 5)
+- [ ] Network motif paper revision, test case construction (Due 10 June)
+- [ ] Specification of GUI panel functional items (Due 10 June)
+- [ ] Code revision, clean-up (Due June 6)
+- [ ] Attribute mapping in Cytoscape (Due June 5)
 
 #### Summary for the week {May 27: June 3}: 
 I've incorporated JGraphT java library for graph based algorithms. Basically, the use case until now is the following: 
