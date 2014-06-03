@@ -6,7 +6,9 @@ Panel vs menu/dialogs?  Depends on number of widgets.  Scrolling panel?
 Batch run a list of networks that point to separate config files?
 
 Two questions for Alex and Scooter:
+
 1) What are best methods to output results to a log file. See specific question on wiki.
+
 2) Is there a better way to pass JGraphT levels back to cityscape after sorting? 
 
 For meeting of A, S, M, and G:
