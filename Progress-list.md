@@ -1,3 +1,4 @@
+- [ ] Examples of envisioned config files for rule mapping (Due 10 June)
 - [ ] Network motif paper revision, test case construction (Due 10 June)
 - [ ] Specification of GUI panel functional items (Due 10 June)
 - [ ] Code revision, clean-up (Due June 6)
