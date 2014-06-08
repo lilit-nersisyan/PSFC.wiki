@@ -9,6 +9,7 @@ I've incorporated JGraphT java library for graph based algorithms. Basically, th
 
 1. current network in Cytoscape is mapped to Graph (psfc). 
 2. each Graph object contains a jgrapht instance, which takes the topology of the graph and returns results of several traversal algorithms (breadth first search, depth first search, and closest first iteration). From these three, only closest first iteration is suitable for ordering the nodes according to their distance to the start node. Since the traversal output is simply the order of nodes, I have to do extra-work for assigning levels to each of the nodes according to their distance to start. Another alternative (which I prefer for now) is to use dijkstra's shortest path algorithm implemented in JGraphT, and assign level values to each node, according to it's shortest path distance to the start node (the start node is the unique node in the graph, who's in-degree is 0. If there are multiple 0 in-degree nodes, the algorithm firstly creates another node and connects it to all 0 in-degree nodes). 
+Should the start node be seen in Cytoscape after creation? 
 3. Thoughts: implementing traversal algorithm myself would result in less redundant code, but more of redundancy in implementation and will probably be more error-prone. 
 4. The levels assigned to each node will be populated in CyTable for nodes in the network (will be implemented shortly). 
 
