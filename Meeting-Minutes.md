@@ -5,6 +5,7 @@ Summarize meetings, key questions and developments here (most recent up top):
 Ask Alex/Scooter if its possible to order nodes by level with a hierarchical (or is that proprietary).  Should we also sort the table by level.
 
 
+
 **June 3, 2014:**
 
 Panel vs menu/dialogs?  Depends on number of widgets.  Scrolling panel?
