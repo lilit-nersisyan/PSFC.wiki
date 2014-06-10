@@ -1,5 +1,5 @@
 ### Panel: initial draft
-![](https://www.dropbox.com/s/2y7qrgbowdeknws/panel.png)
+![panel_draft1_preview](https://www.dropbox.com/s/2y7qrgbowdeknws/panel.png)
 
 **Edge type - Cytoscape attribute mapping**
 Initially there will be two edge types - activation and inhibition. 
