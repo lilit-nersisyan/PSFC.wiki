@@ -1,7 +1,9 @@
+#### Summary for the week {June 4 : June 10}
+Allow the user to modify sorting results - i.e. if they wish to place one node before the other. 
+
 - [ ] Examples of envisioned config files for rule mapping (Due 10 June)
 - [ ] Network motif paper revision, test case construction (Due 10 June)
 - [ ] Specification of GUI panel functional items (Due 10 June)
-      Allow the user to modify sorting results
 - [x] Code revision, clean-up (Due June 6)
 - [x] Attribute mapping in Cytoscape (Due June 5)
 
