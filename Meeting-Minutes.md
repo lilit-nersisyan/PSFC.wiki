@@ -1,6 +1,7 @@
 Summarize meetings, key questions and developments here (most recent up top):
 
 **June 10, 2014:**
+
 Ask Alex/Scooter if its possible to order nodes by level with a hierarchical (or is that proprietary).  Should we also sort the table by level.
 
 
