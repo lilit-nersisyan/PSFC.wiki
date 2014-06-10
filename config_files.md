@@ -1,5 +1,5 @@
 **edgeType.config**
-[edgeType.config](https://www.dropbox.com/s/p0lmf267aiw7c8g/edgeTypes.config)
+[edgeTypes](https://www.dropbox.com/s/lilwz7vp8d8hvex/edgeTypes.config.txt)
 
 **rules.config**
-[rules.config](https://www.dropbox.com/s/e66hne1si4w7nha/rules.config)
+[rules](https://www.dropbox.com/s/khtrwidv652ii34/rules.config.txt)
