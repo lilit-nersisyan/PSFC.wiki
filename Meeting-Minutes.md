@@ -6,6 +6,7 @@ Alex, Scooter, Megan and Graham met to discuss PSFC. Alex will answer cityscape 
 
 Regarding the panel, all of the buttons could probably fit into a single scrollable panel.
 The order of the buttons will be critical to guide the user through a typical work flow.
+
 Add a big [Calculate Signal Flow] button at the bottom.
 
 Suggestion to clearly define the term "Node".
