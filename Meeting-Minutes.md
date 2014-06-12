@@ -15,6 +15,8 @@ Alex will answer question about logging- task monitor (if just a number) and net
 
 Question from June 10 discussion- Should there be an easy/visual way for a user to see and modify the sorted list- should the list sort itself by level initially and could a user click and drag to manually shift objects?  Currently, the table will remain unchanged and the levels will be listed in a column, but not ordered, so will it be difficult to see which one is first vs last etc.?
 
+Long term- combine elements of sigViz and PSFC into a more universal modeling system?
+
 
 **June 10, 2014:**
 
