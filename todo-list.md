@@ -1,3 +1,5 @@
+## Minor tasks
+- [ ] add jb_showNodeTypesActionPerformed method 
 - [ ] 
 - [ ] Perform the visualization on all the open views of the current network 
 
@@ -5,6 +7,6 @@
 
 - [ ] Search for Double, Integer type for node data column (if not found in props file). 
 
-# Major tasks
+## Major tasks
 - [ ] Significance score calculation
 - [ ] Signal propagation on loops
