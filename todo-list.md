@@ -1,5 +1,5 @@
 ## Minor tasks
-- [ ] add jb_showNodeTypesActionPerformed method 
+- [ ] implement jb_checkNodeTypesActionPerformed method 
 - [ ] 
 - [ ] Perform the visualization on all the open views of the current network 
 
