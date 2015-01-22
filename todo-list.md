@@ -1,4 +1,5 @@
 ## Minor tasks
+- [ ] signigicance panel buttons
 - [ ] implement jb_checkNodeTypesActionPerformed method 
 - [ ] implement jtxt_setNumOfSamplings (warning icon if less than 200) 
 - [ ] Search for String type for edge type column (if not found in props file). 
