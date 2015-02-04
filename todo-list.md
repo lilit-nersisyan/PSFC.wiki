@@ -1,5 +1,6 @@
 ## Minor tasks
 
+- [ ] Mention which network is chosen in all tabs (or make it general) 
 - [ ] Notify of presence of loops
 - [ ] Search for String type for edge type column (if not found in props file). 
 - [ ] Search for Double, Integer type for node data column (if not found in props file). 
